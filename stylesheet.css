@@ -21,6 +21,7 @@ nav a { color: var(--muted); }
 .intro { padding-top: 35px; }
 .intro-detail { margin-top: 22px; }
 .intro-label { font-weight: 700; margin-right: .65em; }
+.industry-details { margin: -4px 0 14px; padding-left: 32px; }
 .photo-main { padding: 48px 0 64px; }
 .personal-photo { display: block; width: 100%; max-width: 720px; height: auto; max-height: 75vh; object-fit: contain; margin: 0 auto; }
 h1 { font: 400 32px/1.35 Georgia, "Times New Roman", serif; margin: 0 0 20px; letter-spacing: -.5px; }
